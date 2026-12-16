@@ -11,3 +11,6 @@ __pycache__/
 
 # VS Code settings
 .vscode/
+
+# Raw dataset
+data/Online Retail.xlsx
