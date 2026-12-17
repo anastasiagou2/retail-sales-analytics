@@ -14,3 +14,7 @@ __pycache__/
 
 # Raw dataset
 data/Online Retail.xlsx
+
+# Generated datasets
+data/cleaned_retail.csv
+data/valid_sales.csv
